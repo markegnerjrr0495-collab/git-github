@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Use GitHub</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; color: #1f2328; background: #f6f8fa; }
+    header { background: #24292f; color: #fff; text-align: center; padding: 3rem 1rem; }
+    header h1 { margin: 0; }
+    nav { text-align: center; padding: 0.75rem; background: #fff; border-bottom: 1px solid #d0d7de; }
+    nav a { margin: 0 0.75rem; color: #0969da; }
+    main { max-width: 700px; margin: 0 auto; padding: 1rem; }
+    section { background: #fff; border: 1px solid #d0d7de; border-radius: 8px; padding: 0 1.5rem 0.5rem; margin: 1.5rem 0; }
+    pre { background: #24292f; color: #fff; padding: 0.75rem 1rem; border-radius: 6px; overflow-x: auto; }
+    dt { font-weight: bold; }
+    dd { margin: 0 0 0.75rem; }
+    li { margin-bottom: 0.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>How to Use GitHub</h1>
+    <p>A quick guide for beginners</p>
+  </header>
+
+  <nav>
+    <a href="#basics">Basics</a>
+    <a href="#terms">Key Terms</a>
+    <a href="#workflow">Workflow</a>
+  </nav>
+
+  <main>
+    <section id="basics">
+      <h2>Git vs. GitHub</h2>
+      <p><strong>Git</strong> is a tool that tracks changes to your files on your computer. <strong>GitHub</strong> is a website that hosts Git projects online, so you can back them up and work with others.</p>
+    </section>
+
+    <section id="terms">
+      <h2>Key Terms</h2>
+      <dl>
+        <dt>Repository (repo)</dt><dd>A project folder and its history.</dd>
+        <dt>Commit</dt><dd>A saved snapshot of your changes, with a short message.</dd>
+        <dt>Branch</dt><dd>A separate line of work that leaves the main branch untouched.</dd>
+        <dt>Remote</dt><dd>A copy of your repo hosted elsewhere, such as on GitHub.</dd>
+        <dt>Push / Pull</dt><dd>Send your commits to the remote, or bring new ones down.</dd>
+        <dt>Pull request (PR)</dt><dd>A request to review and merge one branch into another.</dd>
+        <dt>Clone</dt><dd>Download a copy of a repo to your computer.</dd>
+        <dt>Fork</dt><dd>Make your own copy of someone else's repo on GitHub.</dd>
+      </dl>
+    </section>
+
+    <section id="workflow">
+      <h2>Typical Workflow</h2>
+      <p>These steps assume your repo is on GitHub and its main branch has at least one commit.</p>
+      <ol>
+        <li>Clone the repo (use your repo's URL), then move into its folder:
+<pre><code>git clone https://github.com/USERNAME/REPO.git
+cd REPO</code></pre>
+        </li>
+        <li>Create a branch for your change:
+<pre><code>git switch -c my-change</code></pre>
+        </li>
+        <li>Edit your files, then stage and commit them:
+<pre><code>git add .
+git commit -m "Describe your change"</code></pre>
+        </li>
+        <li>Push the branch to GitHub:
+<pre><code>git push -u origin my-change</code></pre>
+        </li>
+        <li>Open a pull request on GitHub.</li>
+        <li>After review, merge it into the main branch.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>

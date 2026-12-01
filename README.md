@@ -1,5 +1,7 @@
 # How GitHub Works
 
+**Website:** This guide is also available as a one-page website. Open `index.html` in your browser to view it.
+
 **Git** is a tool that tracks changes to your files on your computer. **GitHub** is a website that hosts Git projects online, so you can back them up and work with others.
 
 ## Key Terms
