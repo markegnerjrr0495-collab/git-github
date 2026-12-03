@@ -2,7 +2,7 @@
 
 **Website:** This guide is also available as a one-page website. Open `index.html` in your browser to view it.
 
-**Next.js app:** The `hello claude` folder contains a small Next.js app. Run `npm install` then `npm run dev` inside it and open http://localhost:3000. The homepage shows a "Hello, Mark!" greeting and a click counter. Requires Node.js.
+**Next.js app:** The `hello claude` folder contains a Next.js app (App Router, TypeScript, Tailwind, ESLint) created with `create-next-app`. Run `npm install` then `npm run dev` inside it and open http://localhost:3000. The homepage shows a "Hello, Mark!" greeting. Requires Node.js.
 
 **Git** is a tool that tracks changes to your files on your computer. **GitHub** is a website that hosts Git projects online, so you can back them up and work with others.
 
